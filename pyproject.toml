@@ -1,0 +1,12 @@
+[project]
+name = "libraryapi2"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.1.2",
+    "flask-pymongo>=3.0.1",
+    "marshmallow>=4.0.1",
+    "myapplication>=0.1.0",
+    "utils>=1.0.2",
+]
